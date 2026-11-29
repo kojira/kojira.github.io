@@ -93,8 +93,8 @@ window.REPOS = [
     "name": "nmesh",
     "description": "Mesh VPN: Nostr for discovery, WireGuard for data",
     "date": "2026-10-24",
-    "stars": 0,
-    "commits": 23,
+    "stars": 1,
+    "commits": 37,
     "lang": "Go",
     "url": "https://github.com/kojira/nmesh",
     "live": null
@@ -254,7 +254,7 @@ window.REPOS = [
     "description": "All-in-one event-ops platform — announce, recruit, run, score and award hackathons and any event, with real-time presentation and scoring.",
     "date": "2026-05-30",
     "stars": 0,
-    "commits": 1193,
+    "commits": 1195,
     "lang": "TypeScript",
     "url": "https://github.com/428lab/events",
     "live": "https://events.kojira.io"
@@ -544,7 +544,7 @@ window.REPOS = [
     "description": null,
     "date": "2023-02-23",
     "stars": 1,
-    "commits": 1498,
+    "commits": 1500,
     "lang": "JavaScript",
     "url": "https://github.com/kojira/kojira",
     "live": null
@@ -584,7 +584,7 @@ window.REPOS = [
     "description": null,
     "date": "2017-03-24",
     "stars": 0,
-    "commits": 174,
+    "commits": 175,
     "lang": "HTML",
     "url": "https://github.com/kojira/kojira.github.io",
     "live": null
@@ -603,8 +603,8 @@ window.REPOS = [
 ;
 window.TOTALS = {
   "projects": 97,
-  "stars": 100,
-  "commits": 9236,
+  "stars": 101,
+  "commits": 9255,
   "since": 2010
 }
 ;
