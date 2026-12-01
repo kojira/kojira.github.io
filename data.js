@@ -94,7 +94,7 @@ window.REPOS = [
     "description": "Mesh VPN: Nostr for discovery, WireGuard for data",
     "date": "2026-10-24",
     "stars": 1,
-    "commits": 37,
+    "commits": 41,
     "lang": "Go",
     "url": "https://github.com/kojira/nmesh",
     "live": null
@@ -134,7 +134,7 @@ window.REPOS = [
     "description": "View and operate Mac windows from an iPhone over Tailscale: WebRTC video, trackpad-style input, special keys, quick window switching",
     "date": "2026-09-28",
     "stars": 1,
-    "commits": 200,
+    "commits": 204,
     "lang": "Swift",
     "url": "https://github.com/kojira/mac-window-remote",
     "live": null
@@ -544,7 +544,7 @@ window.REPOS = [
     "description": null,
     "date": "2023-02-23",
     "stars": 1,
-    "commits": 1501,
+    "commits": 1503,
     "lang": "JavaScript",
     "url": "https://github.com/kojira/kojira",
     "live": null
@@ -584,7 +584,7 @@ window.REPOS = [
     "description": null,
     "date": "2017-03-24",
     "stars": 0,
-    "commits": 176,
+    "commits": 177,
     "lang": "HTML",
     "url": "https://github.com/kojira/kojira.github.io",
     "live": null
@@ -604,7 +604,7 @@ window.REPOS = [
 window.TOTALS = {
   "projects": 97,
   "stars": 102,
-  "commits": 9261,
+  "commits": 9272,
   "since": 2010
 }
 ;
