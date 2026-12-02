@@ -4,7 +4,7 @@ window.REPOS = [
     "description": "Send Yo! over Nostr (kind 7117, NIP-07). Static TypeScript app on GitHub Pages.",
     "date": "2026-11-27",
     "stars": 0,
-    "commits": 27,
+    "commits": 31,
     "lang": "JavaScript",
     "url": "https://github.com/kojira/nostr-yo",
     "live": null
@@ -544,7 +544,7 @@ window.REPOS = [
     "description": null,
     "date": "2023-02-23",
     "stars": 1,
-    "commits": 1503,
+    "commits": 1505,
     "lang": "JavaScript",
     "url": "https://github.com/kojira/kojira",
     "live": null
@@ -564,7 +564,7 @@ window.REPOS = [
     "description": "Shrine-themed web app that tracks members GitHub activity (Firebase auth + Firestore) and grants titles/achievements. A Yotsuya-lab project.",
     "date": "2021-11-25",
     "stars": 19,
-    "commits": 672,
+    "commits": 674,
     "lang": "JavaScript",
     "url": "https://github.com/428lab/debug-shrine",
     "live": "https://d-shrine.jp"
@@ -584,7 +584,7 @@ window.REPOS = [
     "description": null,
     "date": "2017-03-24",
     "stars": 0,
-    "commits": 177,
+    "commits": 178,
     "lang": "HTML",
     "url": "https://github.com/kojira/kojira.github.io",
     "live": null
@@ -604,7 +604,7 @@ window.REPOS = [
 window.TOTALS = {
   "projects": 97,
   "stars": 102,
-  "commits": 9272,
+  "commits": 9281,
   "since": 2010
 }
 ;
