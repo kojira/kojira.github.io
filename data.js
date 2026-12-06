@@ -4,7 +4,7 @@ window.REPOS = [
     "description": "getupcha (ゲラっちゃ): browser live audio rooms — host, speakers, listeners, chat, raise hand. Nostr for discovery, WebRTC direct, no servers of our own.",
     "date": "2026-12-03",
     "stars": 0,
-    "commits": 44,
+    "commits": 60,
     "lang": "TypeScript",
     "url": "https://github.com/kojira/getupcha",
     "live": "https://kojira.github.io/getupcha/"
@@ -374,7 +374,7 @@ window.REPOS = [
     "description": "A Nostr CLI tool built by AI agent のすたろう ⚡ Written in Rust.",
     "date": "2026-02-08",
     "stars": 0,
-    "commits": 48,
+    "commits": 50,
     "lang": "Rust",
     "url": "https://github.com/kojira/nostaro",
     "live": null
@@ -554,7 +554,7 @@ window.REPOS = [
     "description": null,
     "date": "2023-02-23",
     "stars": 1,
-    "commits": 1511,
+    "commits": 1513,
     "lang": "JavaScript",
     "url": "https://github.com/kojira/kojira",
     "live": null
@@ -594,7 +594,7 @@ window.REPOS = [
     "description": null,
     "date": "2017-03-24",
     "stars": 0,
-    "commits": 181,
+    "commits": 182,
     "lang": "HTML",
     "url": "https://github.com/kojira/kojira.github.io",
     "live": null
@@ -614,7 +614,7 @@ window.REPOS = [
 window.TOTALS = {
   "projects": 98,
   "stars": 101,
-  "commits": 9392,
+  "commits": 9413,
   "since": 2010
 }
 ;
