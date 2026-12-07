@@ -1,10 +1,20 @@
 window.REPOS = [
   {
+    "name": "relay-discovery",
+    "description": "Relay operators publish load, limits and accepted uses (NIP-66 operator reports), and form relay clusters",
+    "date": "2026-12-06",
+    "stars": 0,
+    "commits": 21,
+    "lang": "JavaScript",
+    "url": "https://github.com/kojira/relay-discovery",
+    "live": "https://kojira.github.io/relay-discovery/"
+  },
+  {
     "name": "getupcha",
     "description": "getupcha (ゲラっちゃ): browser live audio rooms — host, speakers, listeners, chat, raise hand. Nostr for discovery, WebRTC direct, no servers of our own.",
     "date": "2026-12-03",
     "stars": 0,
-    "commits": 60,
+    "commits": 74,
     "lang": "TypeScript",
     "url": "https://github.com/kojira/getupcha",
     "live": "https://kojira.github.io/getupcha/"
@@ -114,7 +124,7 @@ window.REPOS = [
     "description": "Gateway processes (Discord / Nostr / Web / CLI) for OpenCrab",
     "date": "2026-10-09",
     "stars": 0,
-    "commits": 436,
+    "commits": 441,
     "lang": "Rust",
     "url": "https://github.com/kojira/opencrab-gateways",
     "live": null
@@ -294,7 +304,7 @@ window.REPOS = [
     "description": "OpenAI-compatible proxy for Anthropic Claude via OAuth (hermit crab borrows the shell)",
     "date": "2026-03-21",
     "stars": 2,
-    "commits": 82,
+    "commits": 86,
     "lang": "TypeScript",
     "url": "https://github.com/kojira/hermit-shell",
     "live": null
@@ -374,7 +384,7 @@ window.REPOS = [
     "description": "A Nostr CLI tool built by AI agent のすたろう ⚡ Written in Rust.",
     "date": "2026-02-08",
     "stars": 0,
-    "commits": 50,
+    "commits": 52,
     "lang": "Rust",
     "url": "https://github.com/kojira/nostaro",
     "live": null
@@ -554,7 +564,7 @@ window.REPOS = [
     "description": null,
     "date": "2023-02-23",
     "stars": 1,
-    "commits": 1513,
+    "commits": 1515,
     "lang": "JavaScript",
     "url": "https://github.com/kojira/kojira",
     "live": null
@@ -594,7 +604,7 @@ window.REPOS = [
     "description": null,
     "date": "2017-03-24",
     "stars": 0,
-    "commits": 182,
+    "commits": 183,
     "lang": "HTML",
     "url": "https://github.com/kojira/kojira.github.io",
     "live": null
@@ -612,9 +622,9 @@ window.REPOS = [
 ]
 ;
 window.TOTALS = {
-  "projects": 98,
+  "projects": 99,
   "stars": 101,
-  "commits": 9413,
+  "commits": 9462,
   "since": 2010
 }
 ;
