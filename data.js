@@ -1,10 +1,20 @@
 window.REPOS = [
   {
+    "name": "nosra",
+    "description": "Lightweight, fast Nostr public-chat client for iOS (Swift + Rust)",
+    "date": "2026-12-08",
+    "stars": 0,
+    "commits": 13,
+    "lang": "Rust",
+    "url": "https://github.com/kojira/nosra",
+    "live": null
+  },
+  {
     "name": "relay-discovery",
     "description": "Relay operators publish load, limits and accepted uses (NIP-66 operator reports), and form relay clusters",
     "date": "2026-12-06",
     "stars": 0,
-    "commits": 21,
+    "commits": 38,
     "lang": "JavaScript",
     "url": "https://github.com/kojira/relay-discovery",
     "live": "https://kojira.github.io/relay-discovery/"
@@ -564,7 +574,7 @@ window.REPOS = [
     "description": null,
     "date": "2023-02-23",
     "stars": 1,
-    "commits": 1515,
+    "commits": 1517,
     "lang": "JavaScript",
     "url": "https://github.com/kojira/kojira",
     "live": null
@@ -604,7 +614,7 @@ window.REPOS = [
     "description": null,
     "date": "2017-03-24",
     "stars": 0,
-    "commits": 183,
+    "commits": 184,
     "lang": "HTML",
     "url": "https://github.com/kojira/kojira.github.io",
     "live": null
@@ -622,9 +632,9 @@ window.REPOS = [
 ]
 ;
 window.TOTALS = {
-  "projects": 99,
+  "projects": 101,
   "stars": 101,
-  "commits": 9462,
+  "commits": 9498,
   "since": 2010
 }
 ;
