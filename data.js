@@ -1,12 +1,22 @@
 window.REPOS = [
   {
-    "name": "nosra",
-    "description": "Lightweight, fast Nostr public-chat client for iOS (Swift + Rust)",
+    "name": "nosnya",
+    "description": "のすにゃ (Nosnya): a lightweight, fast Nostr public-chat client for iOS (Swift + Rust)",
     "date": "2026-12-08",
     "stars": 0,
-    "commits": 13,
-    "lang": "Rust",
-    "url": "https://github.com/kojira/nosra",
+    "commits": 77,
+    "lang": "Swift",
+    "url": "https://github.com/kojira/nosnya",
+    "live": null
+  },
+  {
+    "name": "musefry",
+    "description": null,
+    "date": "2026-12-08",
+    "stars": 1,
+    "commits": 3,
+    "lang": "Shell",
+    "url": "https://github.com/kojira/musefry",
     "live": null
   },
   {
@@ -14,7 +24,7 @@ window.REPOS = [
     "description": "Relay operators publish load, limits and accepted uses (NIP-66 operator reports), and form relay clusters",
     "date": "2026-12-06",
     "stars": 0,
-    "commits": 38,
+    "commits": 45,
     "lang": "JavaScript",
     "url": "https://github.com/kojira/relay-discovery",
     "live": "https://kojira.github.io/relay-discovery/"
@@ -124,7 +134,7 @@ window.REPOS = [
     "description": "Mesh VPN: Nostr for discovery, WireGuard for data",
     "date": "2026-10-24",
     "stars": 1,
-    "commits": 53,
+    "commits": 73,
     "lang": "Go",
     "url": "https://github.com/kojira/nmesh",
     "live": null
@@ -164,7 +174,7 @@ window.REPOS = [
     "description": "View and operate Mac windows from an iPhone over Tailscale: WebRTC video, trackpad-style input, special keys, quick window switching",
     "date": "2026-09-28",
     "stars": 1,
-    "commits": 204,
+    "commits": 209,
     "lang": "Swift",
     "url": "https://github.com/kojira/mac-window-remote",
     "live": null
@@ -304,7 +314,7 @@ window.REPOS = [
     "description": "Bluesky の投稿からジョブとステータスを可視化し、毎日のクエストで目指す姿に近づく Web クライアント。AI 推論は端末内 (Gemini Nano / ONNX) で完結。",
     "date": "2026-04-21",
     "stars": 1,
-    "commits": 886,
+    "commits": 987,
     "lang": "TypeScript",
     "url": "https://github.com/kojira/aozoraquest",
     "live": "https://aozoraquest.app"
@@ -574,7 +584,7 @@ window.REPOS = [
     "description": null,
     "date": "2023-02-23",
     "stars": 1,
-    "commits": 1517,
+    "commits": 1519,
     "lang": "JavaScript",
     "url": "https://github.com/kojira/kojira",
     "live": null
@@ -614,7 +624,7 @@ window.REPOS = [
     "description": null,
     "date": "2017-03-24",
     "stars": 0,
-    "commits": 184,
+    "commits": 185,
     "lang": "HTML",
     "url": "https://github.com/kojira/kojira.github.io",
     "live": null
@@ -633,8 +643,8 @@ window.REPOS = [
 ;
 window.TOTALS = {
   "projects": 101,
-  "stars": 101,
-  "commits": 9498,
+  "stars": 102,
+  "commits": 9698,
   "since": 2010
 }
 ;
