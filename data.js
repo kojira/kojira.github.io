@@ -4,7 +4,7 @@ window.REPOS = [
     "description": "のすにゃ (Nosnya): a lightweight, fast Nostr public-chat client for iOS (Swift + Rust)",
     "date": "2026-12-08",
     "stars": 0,
-    "commits": 91,
+    "commits": 116,
     "lang": "Swift",
     "url": "https://github.com/kojira/nosnya",
     "live": null
@@ -134,7 +134,7 @@ window.REPOS = [
     "description": "Mesh VPN: Nostr for discovery, WireGuard for data",
     "date": "2026-10-24",
     "stars": 1,
-    "commits": 73,
+    "commits": 141,
     "lang": "Go",
     "url": "https://github.com/kojira/nmesh",
     "live": null
@@ -224,7 +224,7 @@ window.REPOS = [
     "description": "An autonomous AI agent framework built in Rust.",
     "date": "2026-06-28",
     "stars": 1,
-    "commits": 1391,
+    "commits": 1399,
     "lang": "Rust",
     "url": "https://github.com/kojira/opencrab",
     "live": null
@@ -584,7 +584,7 @@ window.REPOS = [
     "description": null,
     "date": "2023-02-23",
     "stars": 1,
-    "commits": 1521,
+    "commits": 1523,
     "lang": "JavaScript",
     "url": "https://github.com/kojira/kojira",
     "live": null
@@ -624,7 +624,7 @@ window.REPOS = [
     "description": null,
     "date": "2017-03-24",
     "stars": 0,
-    "commits": 186,
+    "commits": 187,
     "lang": "HTML",
     "url": "https://github.com/kojira/kojira.github.io",
     "live": null
@@ -644,7 +644,7 @@ window.REPOS = [
 window.TOTALS = {
   "projects": 101,
   "stars": 102,
-  "commits": 9718,
+  "commits": 9822,
   "since": 2010
 }
 ;
