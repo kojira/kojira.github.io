@@ -4,7 +4,7 @@ window.REPOS = [
     "description": "のすにゃ (Nosnya): a lightweight, fast Nostr public-chat client for iOS (Swift + Rust)",
     "date": "2026-12-08",
     "stars": 0,
-    "commits": 116,
+    "commits": 133,
     "lang": "Swift",
     "url": "https://github.com/kojira/nosnya",
     "live": null
@@ -14,7 +14,7 @@ window.REPOS = [
     "description": null,
     "date": "2026-12-08",
     "stars": 1,
-    "commits": 4,
+    "commits": 5,
     "lang": "Shell",
     "url": "https://github.com/kojira/musefry",
     "live": null
@@ -24,7 +24,7 @@ window.REPOS = [
     "description": "Relay operators publish load, limits and accepted uses (NIP-66 operator reports), and form relay clusters",
     "date": "2026-12-06",
     "stars": 0,
-    "commits": 45,
+    "commits": 51,
     "lang": "JavaScript",
     "url": "https://github.com/kojira/relay-discovery",
     "live": "https://kojira.github.io/relay-discovery/"
@@ -134,7 +134,7 @@ window.REPOS = [
     "description": "Mesh VPN: Nostr for discovery, WireGuard for data",
     "date": "2026-10-24",
     "stars": 1,
-    "commits": 141,
+    "commits": 149,
     "lang": "Go",
     "url": "https://github.com/kojira/nmesh",
     "live": null
@@ -174,7 +174,7 @@ window.REPOS = [
     "description": "View and operate Mac windows from an iPhone over Tailscale: WebRTC video, trackpad-style input, special keys, quick window switching",
     "date": "2026-09-28",
     "stars": 1,
-    "commits": 209,
+    "commits": 211,
     "lang": "Swift",
     "url": "https://github.com/kojira/mac-window-remote",
     "live": null
@@ -224,7 +224,7 @@ window.REPOS = [
     "description": "An autonomous AI agent framework built in Rust.",
     "date": "2026-06-28",
     "stars": 1,
-    "commits": 1399,
+    "commits": 1401,
     "lang": "Rust",
     "url": "https://github.com/kojira/opencrab",
     "live": null
@@ -294,7 +294,7 @@ window.REPOS = [
     "description": "All-in-one event-ops platform — announce, recruit, run, score and award hackathons and any event, with real-time presentation and scoring.",
     "date": "2026-05-30",
     "stars": 1,
-    "commits": 1203,
+    "commits": 1204,
     "lang": "TypeScript",
     "url": "https://github.com/428lab/events",
     "live": "https://events.kojira.io"
@@ -584,7 +584,7 @@ window.REPOS = [
     "description": null,
     "date": "2023-02-23",
     "stars": 1,
-    "commits": 1523,
+    "commits": 1525,
     "lang": "JavaScript",
     "url": "https://github.com/kojira/kojira",
     "live": null
@@ -624,7 +624,7 @@ window.REPOS = [
     "description": null,
     "date": "2017-03-24",
     "stars": 0,
-    "commits": 187,
+    "commits": 188,
     "lang": "HTML",
     "url": "https://github.com/kojira/kojira.github.io",
     "live": null
@@ -644,7 +644,7 @@ window.REPOS = [
 window.TOTALS = {
   "projects": 101,
   "stars": 102,
-  "commits": 9822,
+  "commits": 9862,
   "since": 2010
 }
 ;
