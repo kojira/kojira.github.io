@@ -4,7 +4,7 @@ window.REPOS = [
     "description": "のすにゃ (Nosnya): a lightweight, fast Nostr public-chat client for iOS (Swift + Rust)",
     "date": "2026-12-08",
     "stars": 0,
-    "commits": 144,
+    "commits": 162,
     "lang": "Swift",
     "url": "https://github.com/kojira/nosnya",
     "live": null
@@ -34,7 +34,7 @@ window.REPOS = [
     "description": "getupcha (ゲラっちゃ): browser live audio rooms — host, speakers, listeners, chat, raise hand. Nostr for discovery, WebRTC direct, no servers of our own.",
     "date": "2026-12-03",
     "stars": 0,
-    "commits": 74,
+    "commits": 81,
     "lang": "TypeScript",
     "url": "https://github.com/kojira/getupcha",
     "live": "https://kojira.github.io/getupcha/"
@@ -134,7 +134,7 @@ window.REPOS = [
     "description": "Mesh VPN: Nostr for discovery, WireGuard for data",
     "date": "2026-10-24",
     "stars": 1,
-    "commits": 150,
+    "commits": 153,
     "lang": "Go",
     "url": "https://github.com/kojira/nmesh",
     "live": null
@@ -584,7 +584,7 @@ window.REPOS = [
     "description": null,
     "date": "2023-02-23",
     "stars": 1,
-    "commits": 1527,
+    "commits": 1529,
     "lang": "JavaScript",
     "url": "https://github.com/kojira/kojira",
     "live": null
@@ -624,7 +624,7 @@ window.REPOS = [
     "description": null,
     "date": "2017-03-24",
     "stars": 0,
-    "commits": 189,
+    "commits": 190,
     "lang": "HTML",
     "url": "https://github.com/kojira/kojira.github.io",
     "live": null
@@ -644,7 +644,7 @@ window.REPOS = [
 window.TOTALS = {
   "projects": 101,
   "stars": 102,
-  "commits": 9902,
+  "commits": 9933,
   "since": 2010
 }
 ;
