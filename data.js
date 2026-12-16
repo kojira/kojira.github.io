@@ -4,7 +4,7 @@ window.REPOS = [
     "description": null,
     "date": "2026-12-15",
     "stars": 0,
-    "commits": 39,
+    "commits": 51,
     "lang": "Rust",
     "url": "https://github.com/kojira/nosmon",
     "live": null
@@ -14,7 +14,7 @@ window.REPOS = [
     "description": "Custom Nostr event specs used by Japanese clients (nosnya), in NIP style",
     "date": "2026-12-15",
     "stars": 0,
-    "commits": 29,
+    "commits": 30,
     "lang": null,
     "url": "https://github.com/kojira/jp-nips",
     "live": null
@@ -24,7 +24,7 @@ window.REPOS = [
     "description": "のすにゃ (Nosnya): a lightweight, fast Nostr public-chat client for iOS (Swift + Rust)",
     "date": "2026-12-08",
     "stars": 0,
-    "commits": 172,
+    "commits": 180,
     "lang": "Swift",
     "url": "https://github.com/kojira/nosnya",
     "live": null
@@ -33,7 +33,7 @@ window.REPOS = [
     "name": "musefry",
     "description": null,
     "date": "2026-12-08",
-    "stars": 1,
+    "stars": 2,
     "commits": 5,
     "lang": "Shell",
     "url": "https://github.com/kojira/musefry",
@@ -154,7 +154,7 @@ window.REPOS = [
     "description": "Mesh VPN: Nostr for discovery, WireGuard for data",
     "date": "2026-10-24",
     "stars": 1,
-    "commits": 171,
+    "commits": 173,
     "lang": "Go",
     "url": "https://github.com/kojira/nmesh",
     "live": null
@@ -164,7 +164,7 @@ window.REPOS = [
     "description": "Gateway processes (Discord / Nostr / Web / CLI) for OpenCrab",
     "date": "2026-10-09",
     "stars": 0,
-    "commits": 461,
+    "commits": 465,
     "lang": "Rust",
     "url": "https://github.com/kojira/opencrab-gateways",
     "live": null
@@ -244,7 +244,7 @@ window.REPOS = [
     "description": "An autonomous AI agent framework built in Rust.",
     "date": "2026-06-28",
     "stars": 1,
-    "commits": 1411,
+    "commits": 1416,
     "lang": "Rust",
     "url": "https://github.com/kojira/opencrab",
     "live": null
@@ -604,7 +604,7 @@ window.REPOS = [
     "description": null,
     "date": "2023-02-23",
     "stars": 1,
-    "commits": 1531,
+    "commits": 1533,
     "lang": "JavaScript",
     "url": "https://github.com/kojira/kojira",
     "live": null
@@ -644,7 +644,7 @@ window.REPOS = [
     "description": null,
     "date": "2017-03-24",
     "stars": 0,
-    "commits": 191,
+    "commits": 192,
     "lang": "HTML",
     "url": "https://github.com/kojira/kojira.github.io",
     "live": null
@@ -663,8 +663,8 @@ window.REPOS = [
 ;
 window.TOTALS = {
   "projects": 103,
-  "stars": 102,
-  "commits": 10040,
+  "stars": 103,
+  "commits": 10075,
   "since": 2010
 }
 ;
