@@ -24,7 +24,7 @@ window.REPOS = [
     "description": "のすにゃ (Nosnya): a lightweight, fast Nostr public-chat client for iOS (Swift + Rust)",
     "date": "2026-12-08",
     "stars": 0,
-    "commits": 191,
+    "commits": 192,
     "lang": "Swift",
     "url": "https://github.com/kojira/nosnya",
     "live": null
@@ -604,7 +604,7 @@ window.REPOS = [
     "description": null,
     "date": "2023-02-23",
     "stars": 1,
-    "commits": 1539,
+    "commits": 1541,
     "lang": "JavaScript",
     "url": "https://github.com/kojira/kojira",
     "live": null
@@ -644,7 +644,7 @@ window.REPOS = [
     "description": null,
     "date": "2017-03-24",
     "stars": 0,
-    "commits": 195,
+    "commits": 196,
     "lang": "HTML",
     "url": "https://github.com/kojira/kojira.github.io",
     "live": null
@@ -664,7 +664,7 @@ window.REPOS = [
 window.TOTALS = {
   "projects": 103,
   "stars": 103,
-  "commits": 10171,
+  "commits": 10175,
   "since": 2010
 }
 ;
