@@ -24,7 +24,7 @@ window.REPOS = [
     "description": "のすにゃ (Nosnya): a lightweight, fast Nostr public-chat client for iOS (Swift + Rust)",
     "date": "2026-12-08",
     "stars": 0,
-    "commits": 193,
+    "commits": 194,
     "lang": "Swift",
     "url": "https://github.com/kojira/nosnya",
     "live": null
@@ -44,7 +44,7 @@ window.REPOS = [
     "description": "Relay operators publish load, limits and accepted uses (NIP-66 operator reports), and form relay clusters",
     "date": "2026-12-06",
     "stars": 0,
-    "commits": 65,
+    "commits": 66,
     "lang": "JavaScript",
     "url": "https://github.com/kojira/relay-discovery",
     "live": "https://kojira.github.io/relay-discovery/"
@@ -344,7 +344,7 @@ window.REPOS = [
     "description": "OpenAI-compatible proxy for Anthropic Claude via OAuth (hermit crab borrows the shell)",
     "date": "2026-03-21",
     "stars": 2,
-    "commits": 86,
+    "commits": 93,
     "lang": "TypeScript",
     "url": "https://github.com/kojira/hermit-shell",
     "live": null
@@ -604,7 +604,7 @@ window.REPOS = [
     "description": null,
     "date": "2023-02-23",
     "stars": 1,
-    "commits": 1543,
+    "commits": 1545,
     "lang": "JavaScript",
     "url": "https://github.com/kojira/kojira",
     "live": null
@@ -644,7 +644,7 @@ window.REPOS = [
     "description": null,
     "date": "2017-03-24",
     "stars": 0,
-    "commits": 197,
+    "commits": 198,
     "lang": "HTML",
     "url": "https://github.com/kojira/kojira.github.io",
     "live": null
@@ -664,7 +664,7 @@ window.REPOS = [
 window.TOTALS = {
   "projects": 103,
   "stars": 103,
-  "commits": 10184,
+  "commits": 10196,
   "since": 2010
 }
 ;
