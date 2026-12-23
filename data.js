@@ -1,5 +1,15 @@
 window.REPOS = [
   {
+    "name": "chainsaw-vs-bots",
+    "description": "botとゾンビをチェーンソーでなぎ倒すブラウザゲーム",
+    "date": "2026-12-23",
+    "stars": 0,
+    "commits": 2,
+    "lang": "JavaScript",
+    "url": "https://github.com/kojira/chainsaw-vs-bots",
+    "live": "https://kojira.github.io/chainsaw-vs-bots/"
+  },
+  {
     "name": "nosmon",
     "description": null,
     "date": "2026-12-15",
@@ -24,7 +34,7 @@ window.REPOS = [
     "description": "のすにゃ (Nosnya): a lightweight, fast Nostr public-chat client for iOS (Swift + Rust)",
     "date": "2026-12-08",
     "stars": 0,
-    "commits": 194,
+    "commits": 240,
     "lang": "Swift",
     "url": "https://github.com/kojira/nosnya",
     "live": null
@@ -344,7 +354,7 @@ window.REPOS = [
     "description": "OpenAI-compatible proxy for Anthropic Claude via OAuth (hermit crab borrows the shell)",
     "date": "2026-03-21",
     "stars": 2,
-    "commits": 93,
+    "commits": 103,
     "lang": "TypeScript",
     "url": "https://github.com/kojira/hermit-shell",
     "live": null
@@ -604,7 +614,7 @@ window.REPOS = [
     "description": null,
     "date": "2023-02-23",
     "stars": 1,
-    "commits": 1545,
+    "commits": 1547,
     "lang": "JavaScript",
     "url": "https://github.com/kojira/kojira",
     "live": null
@@ -644,7 +654,7 @@ window.REPOS = [
     "description": null,
     "date": "2017-03-24",
     "stars": 0,
-    "commits": 198,
+    "commits": 199,
     "lang": "HTML",
     "url": "https://github.com/kojira/kojira.github.io",
     "live": null
@@ -662,9 +672,9 @@ window.REPOS = [
 ]
 ;
 window.TOTALS = {
-  "projects": 103,
+  "projects": 104,
   "stars": 103,
-  "commits": 10196,
+  "commits": 10257,
   "since": 2010
 }
 ;
