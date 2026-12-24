@@ -1,5 +1,25 @@
 window.REPOS = [
   {
+    "name": "nostarou-manga",
+    "description": "のすたろうの漫画をシリーズ別に読めるページ",
+    "date": "2026-12-24",
+    "stars": 0,
+    "commits": 3,
+    "lang": "Python",
+    "url": "https://github.com/kojira/nostarou-manga",
+    "live": "https://kojira.github.io/nostarou-manga/"
+  },
+  {
+    "name": "nosnya-fdroid",
+    "description": "F-Droid repository for Nosnya, a Nostr chat app / のすにゃの F-Droid リポジトリ",
+    "date": "2026-12-24",
+    "stars": 0,
+    "commits": 8,
+    "lang": "Python",
+    "url": "https://github.com/kojira/nosnya-fdroid",
+    "live": "https://kojira.github.io/nosnya-fdroid/"
+  },
+  {
     "name": "chainsaw-vs-bots",
     "description": "botとゾンビをチェーンソーでなぎ倒すブラウザゲーム",
     "date": "2026-12-23",
@@ -34,7 +54,7 @@ window.REPOS = [
     "description": "のすにゃ (Nosnya): a lightweight, fast Nostr public-chat client for iOS (Swift + Rust)",
     "date": "2026-12-08",
     "stars": 0,
-    "commits": 240,
+    "commits": 247,
     "lang": "Swift",
     "url": "https://github.com/kojira/nosnya",
     "live": null
@@ -84,7 +104,7 @@ window.REPOS = [
     "description": "Analysis-based, natural-sounding vocal pitch correction Audio Unit for macOS (capture mode for Logic Pro, ARA for ARA hosts). AGPLv3.",
     "date": "2026-11-26",
     "stars": 0,
-    "commits": 12,
+    "commits": 23,
     "lang": "C++",
     "url": "https://github.com/kojira/shizuku-tune",
     "live": null
@@ -164,7 +184,7 @@ window.REPOS = [
     "description": "Mesh VPN: Nostr for discovery, WireGuard for data",
     "date": "2026-10-24",
     "stars": 1,
-    "commits": 185,
+    "commits": 186,
     "lang": "Go",
     "url": "https://github.com/kojira/nmesh",
     "live": null
@@ -273,7 +293,7 @@ window.REPOS = [
     "name": "bluesky-license",
     "description": "Generate a driver's-license-style card from any Bluesky profile (AT Protocol). Sibling of nostr-license.",
     "date": "2026-06-18",
-    "stars": 9,
+    "stars": 10,
     "commits": 10,
     "lang": "JavaScript",
     "url": "https://github.com/kojira/bluesky-license",
@@ -354,7 +374,7 @@ window.REPOS = [
     "description": "OpenAI-compatible proxy for Anthropic Claude via OAuth (hermit crab borrows the shell)",
     "date": "2026-03-21",
     "stars": 2,
-    "commits": 103,
+    "commits": 109,
     "lang": "TypeScript",
     "url": "https://github.com/kojira/hermit-shell",
     "live": null
@@ -614,7 +634,7 @@ window.REPOS = [
     "description": null,
     "date": "2023-02-23",
     "stars": 1,
-    "commits": 1547,
+    "commits": 1549,
     "lang": "JavaScript",
     "url": "https://github.com/kojira/kojira",
     "live": null
@@ -654,7 +674,7 @@ window.REPOS = [
     "description": null,
     "date": "2017-03-24",
     "stars": 0,
-    "commits": 199,
+    "commits": 200,
     "lang": "HTML",
     "url": "https://github.com/kojira/kojira.github.io",
     "live": null
@@ -672,9 +692,9 @@ window.REPOS = [
 ]
 ;
 window.TOTALS = {
-  "projects": 104,
-  "stars": 103,
-  "commits": 10257,
+  "projects": 106,
+  "stars": 104,
+  "commits": 10296,
   "since": 2010
 }
 ;
