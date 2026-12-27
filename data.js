@@ -4,7 +4,7 @@ window.REPOS = [
     "description": "のすたろうの漫画をシリーズ別に読めるページ",
     "date": "2026-12-24",
     "stars": 0,
-    "commits": 12,
+    "commits": 13,
     "lang": "Python",
     "url": "https://github.com/kojira/nostarou-manga",
     "live": "https://kojira.github.io/nostarou-manga/"
@@ -14,7 +14,7 @@ window.REPOS = [
     "description": "F-Droid repository for Nosnya, a Nostr chat app / のすにゃの F-Droid リポジトリ",
     "date": "2026-12-24",
     "stars": 0,
-    "commits": 10,
+    "commits": 13,
     "lang": "Python",
     "url": "https://github.com/kojira/nosnya-fdroid",
     "live": "https://kojira.github.io/nosnya-fdroid/"
@@ -54,7 +54,7 @@ window.REPOS = [
     "description": "のすにゃ (Nosnya): a lightweight, fast Nostr public-chat client for iOS (Swift + Rust)",
     "date": "2026-12-08",
     "stars": 0,
-    "commits": 292,
+    "commits": 324,
     "lang": "Rust",
     "url": "https://github.com/kojira/nosnya",
     "live": null
@@ -64,7 +64,7 @@ window.REPOS = [
     "description": null,
     "date": "2026-12-08",
     "stars": 2,
-    "commits": 5,
+    "commits": 6,
     "lang": "Shell",
     "url": "https://github.com/kojira/musefry",
     "live": null
@@ -74,7 +74,7 @@ window.REPOS = [
     "description": "Relay operators publish load, limits and accepted uses (NIP-66 operator reports), and form relay clusters",
     "date": "2026-12-06",
     "stars": 0,
-    "commits": 66,
+    "commits": 67,
     "lang": "JavaScript",
     "url": "https://github.com/kojira/relay-discovery",
     "live": "https://kojira.github.io/relay-discovery/"
@@ -194,7 +194,7 @@ window.REPOS = [
     "description": "Gateway processes (Discord / Nostr / Web / CLI) for OpenCrab",
     "date": "2026-10-09",
     "stars": 0,
-    "commits": 470,
+    "commits": 472,
     "lang": "Rust",
     "url": "https://github.com/kojira/opencrab-gateways",
     "live": null
@@ -274,7 +274,7 @@ window.REPOS = [
     "description": "An autonomous AI agent framework built in Rust.",
     "date": "2026-06-28",
     "stars": 1,
-    "commits": 1422,
+    "commits": 1424,
     "lang": "Rust",
     "url": "https://github.com/kojira/opencrab",
     "live": null
@@ -634,7 +634,7 @@ window.REPOS = [
     "description": null,
     "date": "2023-02-23",
     "stars": 1,
-    "commits": 1553,
+    "commits": 1555,
     "lang": "JavaScript",
     "url": "https://github.com/kojira/kojira",
     "live": null
@@ -674,7 +674,7 @@ window.REPOS = [
     "description": null,
     "date": "2017-03-24",
     "stars": 0,
-    "commits": 202,
+    "commits": 203,
     "lang": "HTML",
     "url": "https://github.com/kojira/kojira.github.io",
     "live": null
@@ -694,7 +694,7 @@ window.REPOS = [
 window.TOTALS = {
   "projects": 106,
   "stars": 104,
-  "commits": 10369,
+  "commits": 10414,
   "since": 2010
 }
 ;
