@@ -4,7 +4,7 @@ window.REPOS = [
     "description": "のすたろうの漫画をシリーズ別に読めるページ",
     "date": "2026-12-24",
     "stars": 0,
-    "commits": 13,
+    "commits": 14,
     "lang": "Python",
     "url": "https://github.com/kojira/nostarou-manga",
     "live": "https://kojira.github.io/nostarou-manga/"
@@ -14,7 +14,7 @@ window.REPOS = [
     "description": "F-Droid repository for Nosnya, a Nostr chat app / のすにゃの F-Droid リポジトリ",
     "date": "2026-12-24",
     "stars": 0,
-    "commits": 13,
+    "commits": 14,
     "lang": "Python",
     "url": "https://github.com/kojira/nosnya-fdroid",
     "live": "https://kojira.github.io/nosnya-fdroid/"
@@ -54,7 +54,7 @@ window.REPOS = [
     "description": "のすにゃ (Nosnya): a lightweight, fast Nostr public-chat client for iOS (Swift + Rust)",
     "date": "2026-12-08",
     "stars": 0,
-    "commits": 324,
+    "commits": 328,
     "lang": "Rust",
     "url": "https://github.com/kojira/nosnya",
     "live": null
@@ -634,7 +634,7 @@ window.REPOS = [
     "description": null,
     "date": "2023-02-23",
     "stars": 1,
-    "commits": 1555,
+    "commits": 1557,
     "lang": "JavaScript",
     "url": "https://github.com/kojira/kojira",
     "live": null
@@ -674,7 +674,7 @@ window.REPOS = [
     "description": null,
     "date": "2017-03-24",
     "stars": 0,
-    "commits": 203,
+    "commits": 204,
     "lang": "HTML",
     "url": "https://github.com/kojira/kojira.github.io",
     "live": null
@@ -694,7 +694,7 @@ window.REPOS = [
 window.TOTALS = {
   "projects": 106,
   "stars": 104,
-  "commits": 10414,
+  "commits": 10423,
   "since": 2010
 }
 ;
