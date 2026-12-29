@@ -4,7 +4,7 @@ window.REPOS = [
     "description": "のすたろうの漫画をシリーズ別に読めるページ",
     "date": "2026-12-24",
     "stars": 0,
-    "commits": 14,
+    "commits": 15,
     "lang": "Python",
     "url": "https://github.com/kojira/nostarou-manga",
     "live": "https://kojira.github.io/nostarou-manga/"
@@ -54,7 +54,7 @@ window.REPOS = [
     "description": "のすにゃ (Nosnya): a lightweight, fast Nostr public-chat client for iOS (Swift + Rust)",
     "date": "2026-12-08",
     "stars": 0,
-    "commits": 328,
+    "commits": 335,
     "lang": "Rust",
     "url": "https://github.com/kojira/nosnya",
     "live": null
@@ -634,7 +634,7 @@ window.REPOS = [
     "description": null,
     "date": "2023-02-23",
     "stars": 1,
-    "commits": 1557,
+    "commits": 1559,
     "lang": "JavaScript",
     "url": "https://github.com/kojira/kojira",
     "live": null
@@ -674,7 +674,7 @@ window.REPOS = [
     "description": null,
     "date": "2017-03-24",
     "stars": 0,
-    "commits": 204,
+    "commits": 205,
     "lang": "HTML",
     "url": "https://github.com/kojira/kojira.github.io",
     "live": null
@@ -694,7 +694,7 @@ window.REPOS = [
 window.TOTALS = {
   "projects": 106,
   "stars": 104,
-  "commits": 10423,
+  "commits": 10434,
   "since": 2010
 }
 ;
