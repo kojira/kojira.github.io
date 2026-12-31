@@ -4,7 +4,7 @@ window.REPOS = [
     "description": "のすたろうの漫画をシリーズ別に読めるページ",
     "date": "2026-12-24",
     "stars": 0,
-    "commits": 16,
+    "commits": 17,
     "lang": "Python",
     "url": "https://github.com/kojira/nostarou-manga",
     "live": "https://kojira.github.io/nostarou-manga/"
@@ -14,7 +14,7 @@ window.REPOS = [
     "description": "F-Droid repository for Nosnya, a Nostr chat app / のすにゃの F-Droid リポジトリ",
     "date": "2026-12-24",
     "stars": 0,
-    "commits": 14,
+    "commits": 15,
     "lang": "Python",
     "url": "https://github.com/kojira/nosnya-fdroid",
     "live": "https://kojira.github.io/nosnya-fdroid/"
@@ -54,7 +54,7 @@ window.REPOS = [
     "description": "のすにゃ (Nosnya): a lightweight, fast Nostr public-chat client for iOS (Swift + Rust)",
     "date": "2026-12-08",
     "stars": 0,
-    "commits": 370,
+    "commits": 655,
     "lang": "Rust",
     "url": "https://github.com/kojira/nosnya",
     "live": null
@@ -74,7 +74,7 @@ window.REPOS = [
     "description": "Relay operators publish load, limits and accepted uses (NIP-66 operator reports), and form relay clusters",
     "date": "2026-12-06",
     "stars": 0,
-    "commits": 67,
+    "commits": 68,
     "lang": "JavaScript",
     "url": "https://github.com/kojira/relay-discovery",
     "live": "https://kojira.github.io/relay-discovery/"
@@ -504,7 +504,7 @@ window.REPOS = [
     "description": null,
     "date": "2025-12-05",
     "stars": 3,
-    "commits": 35,
+    "commits": 37,
     "lang": "TypeScript",
     "url": "https://github.com/kojira/NostrYears",
     "live": "https://kojira.github.io/NostrYears/"
@@ -634,7 +634,7 @@ window.REPOS = [
     "description": null,
     "date": "2023-02-23",
     "stars": 1,
-    "commits": 1561,
+    "commits": 1563,
     "lang": "JavaScript",
     "url": "https://github.com/kojira/kojira",
     "live": null
@@ -654,7 +654,7 @@ window.REPOS = [
     "description": "Shrine-themed web app that tracks members GitHub activity (Firebase auth + Firestore) and grants titles/achievements. A Yotsuya-lab project.",
     "date": "2021-11-25",
     "stars": 19,
-    "commits": 675,
+    "commits": 676,
     "lang": "JavaScript",
     "url": "https://github.com/428lab/debug-shrine",
     "live": "https://d-shrine.jp"
@@ -674,7 +674,7 @@ window.REPOS = [
     "description": null,
     "date": "2017-03-24",
     "stars": 0,
-    "commits": 206,
+    "commits": 208,
     "lang": "HTML",
     "url": "https://github.com/kojira/kojira.github.io",
     "live": null
@@ -692,9 +692,9 @@ window.REPOS = [
 ]
 ;
 window.TOTALS = {
-  "projects": 107,
+  "projects": 108,
   "stars": 104,
-  "commits": 10480,
+  "commits": 10776,
   "since": 2010
 }
 ;
